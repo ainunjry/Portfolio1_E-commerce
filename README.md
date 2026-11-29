@@ -769,7 +769,7 @@ and over  at-risk 50 customers  in books and electronics products for the last 4
 #### Key Insight
 
 Satisfaction customer rates zero in on to accumulative qualified transactions for loyal customer.
-The highly Returns customers  represented   87 %  rate based the overall customers.
+The highly Returns customers  represented   87 %  rate based on the overall customers.
 Customers satisfaction  appeared to be more  easily eroded, with  2 returns , potentially leading to churn.
 The young adult customers may require more attention,  making  it important to prioritise their higher returns and churn-
 related to complaints.
