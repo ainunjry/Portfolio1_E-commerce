@@ -676,10 +676,10 @@ and  had 49% higher than those with 4 returns or more.
 Furthermore, customers aged 18-28 had highest returns and churn rate at 8.73 % and 4.43 % respectively across all age 
 groups, meanwhile  customers aged  51 - 60 had the lowest, at 7.48% and 3.65% respectively.
 
-[back to ]9https://github.com/ainunjry/Portfolio1_E-commerce/tree/main#the-query-and-the-table-from-business-question-no7--needed-for-analysis)
+[back to ](https://github.com/ainunjry/Portfolio1_E-commerce/tree/main#the-query-and-the-table-from-business-question-no7--needed-for-analysis)
 
 
-***Business question 8:***
+####***Business question 8:***
 
 Does purchase frequency by customer age  differ between churned - retained customers and customers who return product 
 and those who don't ? 
