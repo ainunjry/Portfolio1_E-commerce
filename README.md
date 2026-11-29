@@ -679,7 +679,7 @@ groups, meanwhile  customers aged  51 - 60 had the lowest, at 7.48% and 3.65% re
 [back to ](https://github.com/ainunjry/Portfolio1_E-commerce/tree/main#the-query-and-the-table-from-business-question-no7--needed-for-analysis)
 
 
-####***Business question 8:***
+#### Business question 8:
 
 Does purchase frequency by customer age  differ between churned - retained customers and customers who return product 
 and those who don't ? 
