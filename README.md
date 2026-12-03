@@ -792,7 +792,10 @@ I uploaded Tableau interactive visualization in format GIF ![View Interactive da
 - [Back to content](https://github.com/ainunjry/Portfolio1_E-commerce/blob/main/README.md#content)
 
 
-  
+- [Click here to view portfolio-2, "Food deliveries"](https://github.com/ainunjry/Portfolio_2_Food_Deliveries)
+
+
+- [Click here to view portfolio_3, "Customer Service Performance"](https://github.com/ainunjry/Portfolio_3_Customer_Service)
 
 
 
